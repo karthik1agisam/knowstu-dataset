@@ -1,0 +1,37 @@
+KnowSTU synthetic dataset - generation summary
+============================================================
+Labeled cases: 504
+Dialogues: 504
+Split: train=456 test=48 (seed=20260817, stratified by problem_behavior.subcategory)
+Case KB: 4 level-segments per training case (see case_rag.py); test cases are excluded from the KB.
+
+NOTE: the gold_doc_ids field in cases.json is a DEAD field carried
+over from the pre-dialogue flat-KB build (dataset.py). The current
+case-KB does not reference doc ids; it stores taxonomy metadata on
+per-level segments. Retained for provenance only.
+
+Cases per problem-behavior subcategory:
+  Addiction                                     21
+  Anxiety                                       21
+  Attention Problem                             21
+  Behavioral Withdrawal                         21
+  Depression                                    21
+  Discipline Violation Outside Class            21
+  Disturbing Discipline Violation in Class      21
+  Extreme Behavior                              21
+  Immoral Behavior                              21
+  Learning Ability Problem                      21
+  Learning Attitude Problem                     21
+  Learning Method Problem                       21
+  Lying Behavior                                21
+  Non-Disturbing Discipline Violation in Class  21
+  Physical Aggression                           21
+  Psychological Withdrawal                      21
+  Puppy Love                                    21
+  Relational Aggression                         21
+  Self-Bragging                                 21
+  Selfishness                                   21
+  Stealing Behavior                             21
+  Stubbornness                                  21
+  Verbal Aggression                             21
+  Verbal Withdrawal                             21
